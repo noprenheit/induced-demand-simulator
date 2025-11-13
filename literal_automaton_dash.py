@@ -59,7 +59,7 @@ app.layout = html.Div(
                                 min=1.0,
                                 max=25.0,
                                 step=0.1,
-                                value=10.0,
+                                value=1.0,
                                 marks={i: str(i) for i in range(1, 26, 4)},
                             )
                         ]),
