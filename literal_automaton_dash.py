@@ -31,6 +31,7 @@ def stationary_distribution(s, p_LY, p_Y, p_notL_notY):
     return pi
 
 app = dash.Dash(__name__)
+server = app.server
 
 app.layout = html.Div(
     style={"fontFamily": "Arial", "margin": "20px auto", "maxWidth": "1000px", "padding": "10px"},
