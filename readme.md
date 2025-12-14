@@ -1,5 +1,7 @@
 # Induced Demand Simulator
 
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e5e81a95-c01d-4123-82c9-2a9cced4789c" />
+
 ## Setup
 
 ```bash
