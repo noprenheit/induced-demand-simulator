@@ -1,3 +1,13 @@
-https://youtu.be/xWl9Gg6XMc8. --- Demo video
+# Setup
+git clone
+cd learning-systems
+python3 -m venv .venv
+source .venv/bin/activate
+python3 induced_demand.py
 
-https://literal-automaton-42a84c7c61fa.herokuapp.com/. --- Demo app
+# Controls
+Space: Widen all roads
+q/a: North +/-
+w/s: East +/-
+e/d: South +/-
+r/f: West +/-
